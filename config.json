@@ -1,0 +1,16 @@
+{
+  "general": {
+    "mode": "auto",
+    "bitcoin": true,
+    "evm": true,
+    "search_type": "all",
+    "random": true,
+    "batch_size": 100000,
+    "address_file": "addresses.txt",
+    "output_file": "found.txt"
+  },
+  "performance": {
+    "max_memory": 0,
+    "threads": 0
+  }
+}
